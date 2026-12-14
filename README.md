@@ -49,6 +49,16 @@ Contributions to an agentic operating system.
 
 ## Selected Projects
 
+### [ASTRO-VET](https://github.com/Udayan6611/Astro-Vet)
+
+**Final-year engineering research project** | 2026–2027
+
+Developing a Bayesian 3D-CNN framework for TESS exoplanet candidate detection and validation, combining uncertainty estimation with proposed physics-informed checks. The data ingestion and tensor preprocessing prototype is present; the full pipeline is under development.
+
+Receiving guidance and mentorship from members of the NASA OSDR AI/ML Working Group.
+
+`Python` `PyTorch` `Lightkurve` `Astropy`
+
 <table>
 <tr><td width="50%" valign="top"><h3>Zyvrok AI</h3><p>AI-powered content repurposing studio.</p><p><code>React · LLM APIs · Supabase</code></p><p><b>Status:</b> Under development</p><a href="https://github.com/Udayan6611/zyvrok-ai">Repository</a></td><td width="50%" valign="top"><h3>Explainable Sales Forecasting</h3><p>Sales forecasting with model explanations through SHAP.</p><p><code>Python · LightGBM · SHAP · Docker</code></p><p><b>Status:</b> Iterating</p><a href="https://github.com/Udayan6611/Explainable-Sales-Forecasting">Repository</a></td></tr>
 <tr><td width="50%" valign="top"><h3>Agentic Loan System</h3><p>Exploring multi-agent financial document processing and loan assessment.</p><p><code>AI agents · Financial workflows</code></p><p><b>Status:</b> Early development</p><a href="https://github.com/Udayan6611/Agentic-Loan-System">Repository</a></td><td width="50%" valign="top"><h3>FoodGraph</h3><p>Personalized food discovery based on taste preferences.</p><p><code>Product development · Food discovery</code></p><p><b>Status:</b> Validation and development</p><a href="https://github.com/Udayan6611/foodgraph">Repository</a></td></tr>
@@ -59,7 +69,6 @@ Contributions to an agentic operating system.
 
 | Project | Repository |
 | :--- | :--- |
-| Astro-Vet (Final-year engineering project) | [View](https://github.com/Udayan6611/Astro-Vet) |
 | DevMentor AI | [View](https://github.com/Udayan6611/devmentor-ai) |
 | Nexus Router | [View](https://github.com/Udayan6611/Nexus-Router) |
 | SwasthaAI Healthcare Portal | [View](https://github.com/Udayan6611/SwasthaAI-Healthcare-Portal) |
@@ -99,7 +108,7 @@ Currently in the research design and dataset preparation phase.
 | :--- | :--- |
 | &lt;/Dev_Spark&gt; | Founder · 550+ members |
 | Bruno | Champion |
-| NASA OSDR AI/ML AWG | Research Contributor |
+| NASA OSDR AI/ML AWG | Receiving guidance and mentorship from members |
 | GirlScript Summer of Code 2026 | Open Source Contributor |
 
 ## GitHub Activity
