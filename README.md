@@ -1,5 +1,5 @@
 <!-- Profile README | Udayan6611 -->
-<p align="center"><img src="./assets/header.svg" width="100%" alt="Udayan Dusane | AI and Software Engineering"/></p>
+<p align="center"><img src="./assets/header.png" width="100%" alt="Udayan Dusane | AI and Software Engineering"/></p>
 <p align="center">
 <a href="https://www.linkedin.com/in/udayan-dusane-447612291/"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/pulls?q=is%3Apr+author%3AUdayan6611+is%3Amerged"><img src="https://img.shields.io/badge/Open_Source-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Open Source"/></a>
