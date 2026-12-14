@@ -49,11 +49,11 @@ Contributions to an agentic operating system.
 
 ## Selected Projects
 
-### [ASTRO-VET](https://github.com/Udayan6611/Astro-Vet)
+### [ASTRO-VET — Exoplanet Detection and Validation using a Bayesian 3D-CNN Framework](https://github.com/Udayan6611/Astro-Vet)
 
 **Final-year engineering research project** | 2026–2027
 
-Developing a Bayesian 3D-CNN framework for TESS exoplanet candidate detection and validation, combining uncertainty estimation with proposed physics-informed checks. The data ingestion and tensor preprocessing prototype is present; the full pipeline is under development.
+A TESS exoplanet candidate vetting framework with implemented data ingestion, spatiotemporal tensor preprocessing, a 3D-CNN classifier, training loop and physics validator with a Keplerian PINN penalty. Full pipeline integration and evaluation are ongoing.
 
 Receiving guidance and mentorship from members of the NASA OSDR AI/ML Working Group.
 
