@@ -49,7 +49,7 @@ Contributions to an agentic operating system.
 
 ## Selected Projects
 
-### [ASTRO-VET — Exoplanet Detection and Validation using a Bayesian 3D-CNN Framework](https://github.com/Udayan6611/Astro-Vet)
+### [ASTRO-VET: A Bayesian 3D-CNN Framework for AI-Enabled Detection and Physics-Grounded Vetting of Exoplanets from Noisy Astronomical Light Curves](https://github.com/Udayan6611/Astro-Vet)
 
 **Final-year engineering research project** | 2026–2027
 
