@@ -12,7 +12,7 @@ I'm Udayan, a Computer Engineering undergraduate from Pune, India.
 
 My interests lie in AI, software engineering and product development. I work on personal projects, contribute to open-source software and explore how technical ideas can become useful products.
 
-I also founded **&lt;/Dev_Spark&gt;**, a developer community, and am currently exploring entrepreneurship through **FoodGraph**.
+I also founded **&lt;/Dev_Spark&gt;**, a developer community with 550+ members, and am currently exploring entrepreneurship through **FoodGraph**.
 
 **Currently:** Deepening my understanding of backend engineering, AI systems and applied machine learning.
 
@@ -59,7 +59,7 @@ Contributions to an agentic operating system.
 
 | Project | Repository |
 | :--- | :--- |
-| Astro-Vet | [View](https://github.com/Udayan6611/Astro-Vet) |
+| Astro-Vet (Final-year engineering project) | [View](https://github.com/Udayan6611/Astro-Vet) |
 | DevMentor AI | [View](https://github.com/Udayan6611/devmentor-ai) |
 | Nexus Router | [View](https://github.com/Udayan6611/Nexus-Router) |
 | SwasthaAI Healthcare Portal | [View](https://github.com/Udayan6611/SwasthaAI-Healthcare-Portal) |
@@ -97,14 +97,13 @@ Currently in the research design and dataset preparation phase.
 
 | Organization | Role |
 | :--- | :--- |
-| &lt;/Dev_Spark&gt; | Founder |
+| &lt;/Dev_Spark&gt; | Founder · 550+ members |
 | Bruno | Champion |
 | NASA OSDR AI/ML AWG | Research Contributor |
 | GirlScript Summer of Code 2026 | Open Source Contributor |
 
 ## GitHub Activity
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Udayan6611&amp;bg_color=0d1117&amp;color=94a3b8&amp;line=38bdf8&amp;point=7dd3fc&amp;area=true&amp;area_color=0e7490&amp;hide_border=true&amp;custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity"/></p>
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=Udayan6611&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=38bdf8&amp;text_color=94a3b8&amp;icon_color=7dd3fc" width="48%" alt="GitHub statistics"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Udayan6611&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=38bdf8&amp;text_color=94a3b8" width="48%" alt="Repository language distribution"/>
