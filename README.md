@@ -1,91 +1,115 @@
-<a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
-
-<h3 align="center">Hey there, I'm <a href="https://freshidea.com/jonah/">Udayan Dusane</a> - aka RudraSlayer <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="28"/></h3>
-
+<!-- Profile README | Udayan6611 -->
+<p align="center"><img src="./assets/header.svg" width="100%" alt="Udayan Dusane | AI and Software Engineering"/></p>
 <p align="center">
-<b>Generative AI • Large Language Models (LLMs) • RAG • AI Agents | Data Science • Machine Learning | Python • SQL | Cloud (GCP • AWS) • Docker | Open Source Contributor</b>
+<a href="https://www.linkedin.com/in/udayan-dusane-447612291/"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3AUdayan6611+is%3Amerged"><img src="https://img.shields.io/badge/Open_Source-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Open Source"/></a>
+<a href="https://www.usebruno.com/"><img src="https://img.shields.io/badge/Bruno-Champion-B87832?style=for-the-badge" alt="Bruno Champion"/></a>
+</p>
+
+## About
+
+I'm Udayan, a Computer Engineering undergraduate from Pune, India.
+
+My interests lie in AI, software engineering and product development. I work on personal projects, contribute to open-source software and explore how technical ideas can become useful products.
+
+I also founded **&lt;/Dev_Spark&gt;**, a developer community, and am currently exploring entrepreneurship through **FoodGraph**.
+
+**Currently:** Deepening my understanding of backend engineering, AI systems and applied machine learning.
+
+## Open Source
+
+<p align="center"><img src="./assets/open-source.svg" width="100%" alt="13 merged technical PRs across five projects; one open external PR, December 2026"/></p>
+
+### Heliox OS
+
+Contributions to an agentic operating system.
+
+| Contribution | Pull Request |
+| :--- | :---: |
+| Screen vision delta thresholding | [#390](https://github.com/VyomKulshrestha/Heliox-OS/pull/390) |
+| Preemptive task scheduling with asyncio priority queues | [#333](https://github.com/VyomKulshrestha/Heliox-OS/pull/333) |
+| Background semantic memory pruning | [#242](https://github.com/VyomKulshrestha/Heliox-OS/pull/242) |
+| Memory-mapped model loading | [#118](https://github.com/VyomKulshrestha/Heliox-OS/pull/118) |
+| Configuration validation during daemon startup | [#99](https://github.com/VyomKulshrestha/Heliox-OS/pull/99) |
+
+### Other Contributions
+
+| Project | Contribution | PR |
+| :--- | :--- | :---: |
+| Arnio | Scikit-learn compatible data cleaning transformer | [#443](https://github.com/im-anishraj/arnio/pull/443) |
+| Arnio | File path validation for data quality reports | [#1494](https://github.com/im-anishraj/arnio/pull/1494) |
+| AgentAPI | Anthropic provider integration | [#21](https://github.com/prajwalsuryawanshi/agentapi/pull/21) |
+| CodeFlowViz | Java AST parsing with Tree-sitter | [#23](https://github.com/kauntiaakash2/CodeFlowViz-2.0/pull/23) |
+| Algo | Linear-time Wiggle Sort in Java | [#2370](https://github.com/ajay-dhangar/algo/pull/2370) |
+| Algo | Monotonic array implementation | [#2330](https://github.com/ajay-dhangar/algo/pull/2330) |
+| Algo | 3Sum and Two Sum II | [#2256](https://github.com/ajay-dhangar/algo/pull/2256) |
+| Algo | Java fast I/O documentation | [#2226](https://github.com/ajay-dhangar/algo/pull/2226) |
+
+[View all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AUdayan6611+is%3Amerged)
+
+## Selected Projects
+
+<table>
+<tr><td width="50%" valign="top"><h3>Zyvrok AI</h3><p>AI-powered content repurposing studio.</p><p><code>React · LLM APIs · Supabase</code></p><p><b>Status:</b> Under development</p><a href="https://github.com/Udayan6611/zyvrok-ai">Repository</a></td><td width="50%" valign="top"><h3>Explainable Sales Forecasting</h3><p>Sales forecasting with model explanations through SHAP.</p><p><code>Python · LightGBM · SHAP · Docker</code></p><p><b>Status:</b> Iterating</p><a href="https://github.com/Udayan6611/Explainable-Sales-Forecasting">Repository</a></td></tr>
+<tr><td width="50%" valign="top"><h3>Agentic Loan System</h3><p>Exploring multi-agent financial document processing and loan assessment.</p><p><code>AI agents · Financial workflows</code></p><p><b>Status:</b> Early development</p><a href="https://github.com/Udayan6611/Agentic-Loan-System">Repository</a></td><td width="50%" valign="top"><h3>FoodGraph</h3><p>Personalized food discovery based on taste preferences.</p><p><code>Product development · Food discovery</code></p><p><b>Status:</b> Validation and development</p><a href="https://github.com/Udayan6611/foodgraph">Repository</a></td></tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+
+| Project | Repository |
+| :--- | :--- |
+| Astro-Vet | [View](https://github.com/Udayan6611/Astro-Vet) |
+| DevMentor AI | [View](https://github.com/Udayan6611/devmentor-ai) |
+| Nexus Router | [View](https://github.com/Udayan6611/Nexus-Router) |
+| SwasthaAI Healthcare Portal | [View](https://github.com/Udayan6611/SwasthaAI-Healthcare-Portal) |
+| Smart Expense Tracker | [View](https://github.com/Udayan6611/Smart_Expense_Tracker) |
+| Gamified Financial Literacy | [View](https://github.com/Udayan6611/DevSpark_WebDevelopment_Gamified_Financial_Literacy_for_Youth) |
+| On-Chain Subscription Service | [View](https://github.com/Udayan6611/On-Chain-Subscription-Service) |
+| COVID-19 Vaccine Analysis | [View](https://github.com/Udayan6611/COVID-19_Vaccine_Statewise_Analysis_Project) |
+| CodSoft Data Science Projects | [View](https://github.com/Udayan6611/CODSOFT) |
+
+</details>
+
+## Technical Stack
+
+Technologies I've worked with or am actively learning.
+
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=python,java,cpp,js&amp;theme=dark" alt="Python, Java, C++, JavaScript"/></td></tr>
+<tr><td><b>AI &amp; Machine Learning</b></td><td><img src="https://skillicons.dev/icons?i=sklearn,tensorflow&amp;theme=dark" alt="Scikit-learn, TensorFlow"/><br/>LLMs, RAG, AI agents, LightGBM, SHAP</td></tr>
+<tr><td><b>Application Development</b></td><td><img src="https://skillicons.dev/icons?i=fastapi,flask,react,nodejs&amp;theme=dark" alt="FastAPI, Flask, React, Node.js"/></td></tr>
+<tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,sqlite&amp;theme=dark" alt="PostgreSQL, MySQL, Supabase, SQLite"/></td></tr>
+<tr><td><b>Infrastructure &amp; Tools</b></td><td><img src="https://skillicons.dev/icons?i=docker,gcp,linux,git,github,vercel&amp;theme=dark" alt="Docker, GCP, Linux, Git, GitHub, Vercel"/></td></tr>
+</table>
+
+## Research Interests
+
+- Agentic systems and local-first AI
+- Explainable machine learning
+- Multilingual LLM safety and evaluation
+
+**Ongoing research exploration:** [Indic LLM Safety Evaluation: Marathi Context](https://github.com/Udayan6611/indic-llm-safety-eval)
+
+Currently in the research design and dataset preparation phase.
+
+## Communities & Affiliations
+
+| Organization | Role |
+| :--- | :--- |
+| &lt;/Dev_Spark&gt; | Founder |
+| Bruno | Champion |
+| NASA OSDR AI/ML AWG | Research Contributor |
+| GirlScript Summer of Code 2026 | Open Source Contributor |
+
+## GitHub Activity
+
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Udayan6611&amp;bg_color=0d1117&amp;color=94a3b8&amp;line=38bdf8&amp;point=7dd3fc&amp;area=true&amp;area_color=0e7490&amp;hide_border=true&amp;custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity"/></p>
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Udayan6611&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=38bdf8&amp;text_color=94a3b8&amp;icon_color=7dd3fc" width="48%" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Udayan6611&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=38bdf8&amp;text_color=94a3b8" width="48%" alt="Repository language distribution"/>
 </p>
 
 ---
 
-- 🔭 **I’m currently working on:** Building Applied AI & Agentic workflows, and contributing to Open Source via **GSSoC**.
-- 🌱 **I’m currently learning:** Advanced Java (transitioning to Spring/Spring Boot), MongoDB, Advanced RAG architectures, LangGraph, and Genkit.
-- 💬 **Ask me about:** LLM frameworks, "Value-First" Data Science, tech community building (GDG, API Community Pune), or theatre scripts!
-- 😄 **Pronouns:** Dr. Udayan
-- ⚡ **Fun fact:** I blend tech and leadership — I build impactful AI inference systems while leading as the **Google ELP Co-Head of Operations (Pune Region)**, **AI Developer for E-Cell**, and contributing to the **NASA OSDR**!
-
----
-
-### 🚀 Key Highlights & Achievements
-
-- 🌌 **NASA OSDR Contributor:** Utilizing AI/ML frameworks to analyze high-dimensional space biology data within NASA's Open Science Data Repository under the AIML AWG.
-- ⚡ **Tech Leadership:** Appointed as the **Google ELP Co-Head of Operations (Pune Region)** and serving as the AI Developer for DYPCOEI E-Cell.
-- 🛠️ **Hackathons & Credentials:** Participant in the **Smart India Hackathon (SIH)** and recently earned the **Google Gemini Certified University Student** credential.
-- 🌐 **Open Source Advocate:** Active contributor to the **GirlScript Summer of Code (GSSoC) 2026**.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-**Languages:**  
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Java (Learning)](https://img.shields.io/badge/Java_(Learning)-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) 
-
-**Databases:**  
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F50000?style=plastic&logo=oracle&logoColor=white) ![MongoDB (Learning)](https://img.shields.io/badge/MongoDB_(Learning)-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white)
-
-**Generative AI, ML & Data Science:**  
-![GenAI](https://img.shields.io/badge/GenAI-000000?style=plastic) ![RAG](https://img.shields.io/badge/RAG-4479A1?style=plastic) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=plastic&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=plastic) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-ffdd54?style=plastic) ![SHAP](https://img.shields.io/badge/SHAP-%23FE4B4B?style=plastic) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=plastic&logo=numpy&logoColor=blue) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) 
-
-**Frontend Development:**  
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB)
-
-**Backend & Cloud:**  
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![Spring Boot (Learning)](https://img.shields.io/badge/Spring_Boot_(Learning)-6DB33F?style=plastic&logo=spring&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) 
-
-**DevOps, Hardware & Tools:**  
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=plastic&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=plastic&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=plastic&logo=powerbi&logoColor=black) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white)
-
----
-
-### 🔬 Featured Research & Projects
-
-#### 📈 Explainable Sales Forecasting
-*End-to-End Deployed ML Application*
-- Engineered advanced time-series features (rolling averages, lags) using Pandas and LightGBM to improve predictive accuracy by 66%.
-- Integrated SHAP for model-agnostic explainability and containerized the application with Docker for serverless deployment on Google Cloud Run.
-
-#### 🧠 Autonomous Local AI Pipeline
-*Offline Edge Inference & Knowledge Assistant*
-- Engineered a fully offline AI assistant using llama.cpp to run local LLMs (Qwen2.5-Coder) directly on hardware, eliminating cloud latency.
-- Built automated scraping pipelines and integrated AnythingLLM for a local vector database, enabling offline Retrieval-Augmented Generation (RAG).
-
-#### 🤖 Agentic Loan Processing System
-*Distributed Multi-Agent Architecture*
-- Developed a distributed backend utilizing a master orchestrator to route complex KYC and credit modeling tasks to specialized worker agents using relational databases.
-
----
-
-### 📊 GitHub Analytics
-
-![](https://github-readme-stats.vercel.app/api?username=Udayan6611&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Udayan6611&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Udayan6611&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
----
-
-### 🤝🏻 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/udayan-dusane-447612291) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Udayan9604) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/dA6sw8Xg) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:udayandusane9604@gmail.com) 
-
-**If you are impressed with my work, you can Buy me A Coffee:**  
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Udayan9604) 
-
----
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-[![](https://visitcount.itsvg.in/api?id=Udayan6611&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">Open to engineering opportunities, open-source collaboration and technical discussions.<br/><br/><a href="https://www.linkedin.com/in/udayan-dusane-447612291/">Connect on LinkedIn</a></p>
